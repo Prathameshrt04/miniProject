@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #f8f9fa;
+}
+
+main {
+  flex: 1;
+}
